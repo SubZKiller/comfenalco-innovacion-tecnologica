@@ -1,0 +1,117 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" width="100%" height="100%">
+  <defs>
+    <style>
+      .bg { fill: #0f172a; }
+      .box { fill: #1e293b; stroke: #334155; stroke-width: 2; rx: 8; }
+      .box-power { fill: #2a1215; stroke: #e11d48; stroke-width: 2; rx: 8; }
+      .box-btn { fill: #201a14; stroke: #d97706; stroke-width: 2; rx: 8; }
+      .title { font-family: system-ui, -apple-system, sans-serif; font-size: 18px; font-weight: bold; fill: #f8fafc; }
+      .subtitle { font-family: system-ui, -apple-system, sans-serif; font-size: 12px; fill: #94a3b8; }
+      .label { font-family: system-ui, -apple-system, sans-serif; font-size: 13px; font-weight: 600; fill: #cbd5e1; }
+      .pin { font-family: monospace; font-size: 12px; font-weight: bold; fill: #38bdf8; }
+      .wire-vcc { stroke: #ef4444; stroke-width: 3; fill: none; stroke-linecap: round; }
+      .wire-gnd { stroke: #0284c7; stroke-width: 3; fill: none; stroke-linecap: round; }
+      .wire-sig { stroke: #10b981; stroke-width: 3; fill: none; stroke-linecap: round; }
+      .wire-btn { stroke: #f59e0b; stroke-width: 3; fill: none; stroke-linecap: round; }
+      .wire-ac-l { stroke: #f97316; stroke-width: 4; fill: none; stroke-linecap: round; }
+      .wire-ac-n { stroke: #3b82f6; stroke-width: 4; fill: none; stroke-linecap: round; }
+      .tag { font-family: monospace; font-size: 10px; font-weight: bold; fill: #ffffff; }
+    </style>
+  </defs>
+
+  <!-- Background -->
+  <rect width="900" height="520" class="bg" rx="12" />
+
+  <!-- Main Title -->
+  <text x="30" y="40" class="title">Esquema Electrónico: Sistema de Timbre y Alarma con Arduino</text>
+  <text x="30" y="62" class="subtitle">Comfenalco Tolima - Instituto Técnico Augusto E. Medina | Convenio Paz y Región 2026B</text>
+
+  <!-- Module 1: Arduino Uno/Nano -->
+  <rect x="50" y="100" width="220" height="340" class="box" />
+  <rect x="50" y="100" width="220" height="36" fill="#0284c7" rx="8" />
+  <text x="160" y="124" class="title" text-anchor="middle" font-size="14">ARDUINO UNO / NANO</text>
+  
+  <text x="70" y="170" class="pin">PIN 5V  (VCC)</text>
+  <circle cx="250" cy="165" r="5" fill="#ef4444" />
+
+  <text x="70" y="210" class="pin">PIN GND (GND)</text>
+  <circle cx="250" cy="205" r="5" fill="#0284c7" />
+
+  <text x="70" y="270" class="pin">PIN D7  (SALIDA RELÉ)</text>
+  <circle cx="250" cy="265" r="5" fill="#10b981" />
+
+  <text x="70" y="350" class="pin">PIN D2  (ENTRADA SETA)</text>
+  <circle cx="250" cy="345" r="5" fill="#f59e0b" />
+
+  <text x="70" y="390" class="pin">PIN GND (RETORNO SETA)</text>
+  <circle cx="250" cy="385" r="5" fill="#0284c7" />
+
+  <!-- Module 2: Módulo Relé Optoacoplado -->
+  <rect x="360" y="100" width="210" height="210" class="box" />
+  <rect x="360" y="100" width="210" height="36" fill="#059669" rx="8" />
+  <text x="465" y="124" class="title" text-anchor="middle" font-size="14">MÓDULO RELÉ (5V / 10A)</text>
+
+  <circle cx="380" cy="165" r="5" fill="#ef4444" />
+  <text x="395" y="170" class="pin">VCC (5V)</text>
+
+  <circle cx="380" cy="205" r="5" fill="#0284c7" />
+  <text x="395" y="210" class="pin">GND (0V)</text>
+
+  <circle cx="380" cy="265" r="5" fill="#10b981" />
+  <text x="395" y="270" class="pin">IN  (CONTROL D7)</text>
+
+  <circle cx="550" cy="170" r="6" fill="#f97316" />
+  <text x="510" y="175" class="pin">COM</text>
+
+  <circle cx="550" cy="240" r="6" fill="#f97316" />
+  <text x="520" y="245" class="pin">NO</text>
+
+  <!-- Module 3: Pulsador Seta 22mm -->
+  <rect x="360" y="340" width="210" height="130" class="box-btn" />
+  <rect x="360" y="340" width="210" height="32" fill="#b45309" rx="8" />
+  <text x="465" y="362" class="title" text-anchor="middle" font-size="13">SETA DE EMERGENCIA 22mm</text>
+
+  <circle cx="380" cy="400" r="5" fill="#f59e0b" />
+  <text x="395" y="405" class="pin">Terminal 13 (NO)</text>
+
+  <circle cx="380" cy="440" r="5" fill="#0284c7" />
+  <text x="395" y="445" class="pin">Terminal 14 (NO)</text>
+
+  <!-- Module 4: Potencia CA & Timbre -->
+  <rect x="660" y="100" width="200" height="250" class="box-power" />
+  <rect x="660" y="100" width="200" height="36" fill="#be123c" rx="8" />
+  <text x="760" y="124" class="title" text-anchor="middle" font-size="14">TIMBRE / CARGA 110V</text>
+
+  <circle cx="680" cy="180" r="6" fill="#f97316" />
+  <text x="700" y="185" class="pin">Línea 1 (Fase)</text>
+
+  <circle cx="680" cy="270" r="6" fill="#3b82f6" />
+  <text x="700" y="275" class="pin">Línea 2 (Neutro)</text>
+
+  <rect x="680" y="300" width="160" height="30" fill="#3f1218" rx="4" />
+  <text x="760" y="320" class="label" text-anchor="middle" font-size="11">Sirena Industrial / Campana</text>
+
+  <!-- WIRES: Control 5V -->
+  <path d="M 250 165 L 380 165" class="wire-vcc" />
+  <path d="M 250 205 L 380 205" class="wire-gnd" />
+  <path d="M 250 265 L 380 265" class="wire-sig" />
+
+  <!-- WIRES: Seta de Emergencia -->
+  <path d="M 250 345 L 310 345 L 310 400 L 380 400" class="wire-btn" />
+  <path d="M 250 385 L 290 385 L 290 440 L 380 440" class="wire-gnd" />
+
+  <!-- WIRES: Potencia CA -->
+  <!-- Red 110V Fase to COM -->
+  <path d="M 550 170 L 610 170 L 610 70 L 820 70" class="wire-ac-l" />
+  <text x="825" y="75" class="label" fill="#f97316">Fase 110V CA</text>
+
+  <!-- Relé NO to Timbre Línea 1 -->
+  <path d="M 550 240 L 620 240 L 620 180 L 680 180" class="wire-ac-l" />
+
+  <!-- Red 110V Neutro to Timbre Línea 2 -->
+  <path d="M 680 270 L 630 270 L 630 480 L 820 480" class="wire-ac-n" />
+  <text x="825" y="485" class="label" fill="#3b82f6">Neutro CA</text>
+
+  <!-- Footer Tag -->
+  <text x="450" y="505" class="subtitle" text-anchor="middle">Aislamiento Galvánico por Optoacoplador: Cero riesgo eléctrico entre CA y DC</text>
+</svg>
