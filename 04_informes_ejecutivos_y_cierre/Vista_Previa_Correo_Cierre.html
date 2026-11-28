@@ -7,144 +7,142 @@
 <style>
   body {
     font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
-    color: #1A202C;
-    background-color: #FFFFFF;
+    color: #1E293B;
+    background-color: #F8FAFC;
     margin: 0;
-    padding: 16px;
+    padding: 20px;
     line-height: 1.6;
   }
   .container {
     max-width: 900px;
     margin: 0 auto;
     background-color: #FFFFFF;
-    border: 1px solid #CBD5E1;
-    border-radius: 6px;
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.06);
     overflow: hidden;
+    border: 1px solid #E2E8F0;
   }
   .header {
-    background-color: #F8FAFC;
-    color: #0F172A;
-    padding: 24px 30px;
-    border-bottom: 2px solid #E2E8F0;
+    background: linear-gradient(135deg, #0A4D2E 0%, #15803D 100%);
+    color: #FFFFFF;
+    padding: 28px 32px;
   }
   .header h1 {
     margin: 0 0 6px 0;
-    font-size: 21px;
+    font-size: 22px;
     font-weight: 700;
-    color: #0F172A;
+    letter-spacing: 0.3px;
+    color: #FFFFFF;
   }
   .header p {
     margin: 0;
     font-size: 14px;
-    color: #475569;
+    color: #DCFCE7;
     font-weight: 500;
   }
   .content {
-    padding: 28px 30px;
-    background-color: #FFFFFF;
+    padding: 32px;
   }
-  .meta-box {
+  .meta-info {
     background-color: #F8FAFC;
-    border: 1px solid #E2E8F0;
-    border-left: 4px solid #475569;
     padding: 14px 18px;
-    border-radius: 4px;
-    margin-bottom: 22px;
+    border-radius: 6px;
+    margin-bottom: 24px;
+    border: 1px solid #E2E8F0;
+    border-left: 5px solid #0A4D2E;
     font-size: 14px;
     color: #1E293B;
   }
-  .meta-box p {
+  .meta-info p {
     margin: 3px 0;
   }
   p {
     font-size: 15px;
-    color: #1E293B;
+    color: #334155;
     margin-bottom: 16px;
     text-align: justify;
   }
   .products-table {
     width: 100%;
     border-collapse: collapse;
-    margin: 24px 0;
+    margin: 26px 0;
     font-size: 14px;
-    background-color: #FFFFFF;
   }
   .products-table th {
-    background-color: #F1F5F9;
-    color: #0F172A;
+    background-color: #0A4D2E;
+    color: #FFFFFF;
     text-align: left;
     padding: 12px 14px;
     font-weight: 700;
-    border: 1px solid #CBD5E1;
+    border: 1px solid #0A4D2E;
   }
   .products-table td {
     padding: 14px;
     border: 1px solid #CBD5E1;
     vertical-align: top;
-    background-color: #FFFFFF;
-    color: #1E293B;
+  }
+  .products-table tr:nth-child(even) {
+    background-color: #F8FAFC;
   }
   .student-name {
     font-weight: 700;
     color: #0F172A;
-    font-size: 14.5px;
+    white-space: nowrap;
   }
-  .project-title {
+  .project-name {
     font-weight: 700;
-    color: #0F172A;
+    color: #0A4D2E;
     font-size: 14.5px;
-    margin-bottom: 4px;
   }
-  .project-sub {
-    font-size: 12.5px;
-    color: #64748B;
-  }
-  .link-btn {
+  .link-pill {
     display: inline-block;
-    background-color: #FFFFFF;
-    border: 1px solid #64748B;
-    color: #0F172A !important;
-    text-decoration: underline;
-    padding: 5px 10px;
+    padding: 5px 12px;
     border-radius: 4px;
-    font-size: 13px;
+    font-size: 12px;
     font-weight: 600;
-    margin: 4px 0;
+    margin: 3px 0;
+    text-decoration: none;
+    transition: opacity 0.2s;
   }
-  .link-btn:hover {
-    background-color: #F1F5F9;
-    color: #000000 !important;
+  .link-pill:hover {
+    opacity: 0.9;
   }
-  .callout-box {
-    background-color: #F8FAFC;
-    border: 1px solid #CBD5E1;
-    border-left: 4px solid #0F172A;
-    border-radius: 4px;
+  .link-github {
+    background-color: #24292E;
+    color: #FFFFFF !important;
+  }
+  .link-green {
+    background-color: #0A4D2E;
+    color: #FFFFFF !important;
+  }
+  .link-edit {
+    background-color: #D97706;
+    color: #FFFFFF !important;
+  }
+  .banner-box {
+    background-color: #F0FDF4;
+    border: 1px solid #BBF7D0;
+    border-left: 5px solid #0A4D2E;
+    border-radius: 6px;
     padding: 16px 20px;
-    margin: 24px 0;
-    color: #1E293B;
+    margin: 26px 0;
   }
-  .callout-box h4 {
+  .banner-box h4 {
     margin: 0 0 8px 0;
-    color: #0F172A;
+    color: #0A4D2E;
     font-size: 15px;
     font-weight: 700;
   }
-  .callout-box p {
-    margin: 5px 0;
+  .banner-box p {
+    margin: 4px 0;
     font-size: 14px;
     color: #1E293B;
   }
-  .callout-box a {
-    color: #0F172A;
-    font-weight: 600;
-    text-decoration: underline;
-  }
   .footer {
     border-top: 1px solid #E2E8F0;
-    padding: 20px 30px;
+    padding: 24px 32px;
     background-color: #F8FAFC;
-    font-size: 13px;
+    font-size: 13.5px;
     color: #64748B;
   }
 </style>
@@ -158,7 +156,7 @@
   </div>
 
   <div class="content">
-    <div class="meta-box">
+    <div class="meta-info">
       <p><strong>Fecha:</strong> Ibagué, 28 de noviembre de 2026</p>
       <p><strong>Para:</strong> Estimado jefe Milton Patarroyo / Coordinación Académica</p>
       <p><strong>Institución:</strong> Caja de Compensación Familiar Comfenalco Tolima &mdash; Instituto Técnico Augusto E. Medina</p>
@@ -187,67 +185,67 @@
         <tr>
           <td class="student-name">Edgar Felipe Reinoso Batanelo</td>
           <td>
-            <div class="project-title">Automatización de emisión de certificados</div>
-            <div class="project-sub">Cursos de Trabajo Seguro en Alturas</div>
+            <div class="project-name">Automatización de emisión de certificados</div>
+            <small style="color: #64748B;">Cursos de Trabajo Seguro en Alturas</small>
           </td>
           <td>
             <strong>Código fuente y scripts (.gs, .bas, .cls y .txt):</strong><br>
-            <a href="https://github.com/SubZKiller/comfenalco-innovacion-tecnologica/tree/main/01_automatizacion_certificados" class="link-btn" target="_blank">&rarr; GitHub: Módulo Certificados</a><br>
-            <span style="font-size: 12px; color: #475569;">Incluye copias en texto plano (.txt) para fácil lectura y respaldo sin necesidad de software especializado.</span><br><br>
+            <a href="https://github.com/SubZKiller/comfenalco-innovacion-tecnologica/tree/main/01_automatizacion_certificados" class="link-pill link-github" target="_blank">&rarr; GitHub: Módulo Certificados</a><br>
+            <small style="color: #64748B;">Incluye copias en texto plano (.txt) para fácil consulta y respaldo.</small><br><br>
             <strong>Documento Técnico (PDF):</strong><br>
-            <a href="https://drive.google.com/file/d/1ktb6N7xlRLMbvgz8uSa1egitTSaSX7Cx/view?usp=drive_link" class="link-btn" target="_blank">&rarr; Diagnóstico y Planteamiento (PDF)</a><br><br>
+            <a href="https://drive.google.com/file/d/1ktb6N7xlRLMbvgz8uSa1egitTSaSX7Cx/view?usp=drive_link" class="link-pill link-green" target="_blank">&rarr; Ver Diagnóstico en Drive (PDF)</a><br><br>
             <strong>Paquete comprimido (.zip):</strong><br>
-            <span style="font-size: 12.5px; color: #334155;">Archivo adjunto: <code>comfenalco-innovacion-tecnologica.zip</code></span>
+            <small style="color: #334155;">Archivo adjunto: <code>comfenalco-innovacion-tecnologica.zip</code></small>
           </td>
           <td>
-            <a href="https://docs.google.com/presentation/d/1jAXsGBTCvnPRJrAwG0adfp06Zy4R2BumBOj1qdnT6aU/edit?usp=drive_link" class="link-btn" target="_blank">&rarr; Google Slides (Editable)</a>
+            <a href="https://docs.google.com/presentation/d/1jAXsGBTCvnPRJrAwG0adfp06Zy4R2BumBOj1qdnT6aU/edit?usp=drive_link" class="link-pill link-edit" target="_blank">&rarr; Diapositivas Editables (Google Slides)</a>
           </td>
         </tr>
 
         <tr>
           <td class="student-name">Edgar Felipe Reinoso Batanelo</td>
           <td>
-            <div class="project-title">Proyección inalámbrica en aulas</div>
-            <div class="project-sub">Sede Calle 14</div>
+            <div class="project-name">Proyección inalámbrica en aulas</div>
+            <small style="color: #64748B;">Sede Calle 14</small>
           </td>
           <td>
             <strong>Documento Técnico (PDF):</strong><br>
-            <a href="https://drive.google.com/file/d/19gY5pwCNEwSzQ5Rd4wP18ujvMbrUoHKX/view?usp=drive_link" class="link-btn" target="_blank">&rarr; Optimización de Proyección (PDF)</a><br><br>
+            <a href="https://drive.google.com/file/d/19gY5pwCNEwSzQ5Rd4wP18ujvMbrUoHKX/view?usp=drive_link" class="link-pill link-green" target="_blank">&rarr; Ver Optimización Proyección en Drive (PDF)</a><br><br>
             <strong>Infografía y Guía Docente (PDF):</strong><br>
-            <span style="font-size: 12.5px; color: #334155;">Guía ilustrada paso a paso para duplicación de pantalla docente (Windows + K).</span>
+            <small style="color: #334155;">Guía de conexión inalámbrica Windows + K para aulas.</small>
           </td>
           <td>
-            <a href="https://docs.google.com/presentation/d/1HDXhf-BDR_m2j1eBbO089tC1fc3LxbMoR-LHJViULmg/edit?usp=drive_link" class="link-btn" target="_blank">&rarr; Google Slides (Editable)</a>
+            <a href="https://docs.google.com/presentation/d/1HDXhf-BDR_m2j1eBbO089tC1fc3LxbMoR-LHJViULmg/edit?usp=drive_link" class="link-pill link-edit" target="_blank">&rarr; Diapositivas Editables (Google Slides)</a>
           </td>
         </tr>
 
         <tr>
           <td class="student-name">Edgar Felipe Reinoso Batanelo</td>
           <td>
-            <div class="project-title">Sistema de timbre y alerta temprana</div>
-            <div class="project-sub">Control de Horarios y Emergencia</div>
+            <div class="project-name">Sistema de timbre y alerta temprana</div>
+            <small style="color: #64748B;">Control de Horarios y Emergencia</small>
           </td>
           <td>
             <strong>Firmware Arduino C++, esquemáticos y BOM:</strong><br>
-            <a href="https://github.com/SubZKiller/comfenalco-innovacion-tecnologica/tree/main/02_sistema_timbre_arduino" class="link-btn" target="_blank">&rarr; GitHub: Sistema Timbre Arduino</a><br>
-            <span style="font-size: 12px; color: #475569;">Incluye firmware .ino, copia en .txt, diagrama SVG vectorial y hoja de ruta SAT.</span><br><br>
+            <a href="https://github.com/SubZKiller/comfenalco-innovacion-tecnologica/tree/main/02_sistema_timbre_arduino" class="link-pill link-github" target="_blank">&rarr; GitHub: Sistema Timbre Arduino</a><br>
+            <small style="color: #64748B;">Incluye código .ino, copia en .txt, diagrama SVG y hoja de ruta SAT.</small><br><br>
             <strong>Plan de Acción Técnico (PDF):</strong><br>
-            <a href="https://drive.google.com/file/d/1jIcGjT6d0H_yfhMJJGIn1FA6b2LaA7QT/view?usp=sharing" class="link-btn" target="_blank">&rarr; Plan de Acción Timbre (PDF)</a><br><br>
+            <a href="https://drive.google.com/file/d/1jIcGjT6d0H_yfhMJJGIn1FA6b2LaA7QT/view?usp=sharing" class="link-pill link-green" target="_blank">&rarr; Ver Plan de Acción Timbre en Drive (PDF)</a><br><br>
             <strong>Paquete comprimido (.zip):</strong><br>
-            <span style="font-size: 12.5px; color: #334155;">Archivo adjunto: <code>comfenalco-innovacion-tecnologica.zip</code></span>
+            <small style="color: #334155;">Archivo adjunto: <code>comfenalco-innovacion-tecnologica.zip</code></small>
           </td>
           <td>
-            <a href="https://docs.google.com/presentation/d/1qdLPglPmLMwaw8YrSICbs-Qom5_niU2c4xwEhQJx4uw/edit?usp=drive_link" class="link-btn" target="_blank">&rarr; Google Slides (Editable)</a>
+            <a href="https://docs.google.com/presentation/d/1qdLPglPmLMwaw8YrSICbs-Qom5_niU2c4xwEhQJx4uw/edit?usp=drive_link" class="link-pill link-edit" target="_blank">&rarr; Diapositivas Editables (Google Slides)</a>
           </td>
         </tr>
       </tbody>
     </table>
 
-    <div class="callout-box">
+    <div class="banner-box">
       <h4>Repositorio Central y Presentación Ejecutiva Integral:</h4>
-      <p>&bull; <strong>Informe Ejecutivo Integral (Macroproyecto):</strong> <a href="https://docs.google.com/presentation/d/1N11gpkVH03zJqEb2lqRwQNP_KF1W0M0O-Hq5x6VZWSA/edit?usp=sharing" target="_blank">Presentación Consolidada (20 Diapositivas)</a></p>
-      <p>&bull; <strong>Repositorio Completo en GitHub:</strong> <a href="https://github.com/SubZKiller/comfenalco-innovacion-tecnologica" target="_blank">https://github.com/SubZKiller/comfenalco-innovacion-tecnologica</a></p>
-      <p>&bull; <strong>Documento Borrador en Google Docs:</strong> <a href="https://docs.google.com/document/d/1Ky1aZ6Eg6p6WaXg73DCf_O0IwfN0baYF82Jge5TeEYw/edit?tab=t.0" target="_blank">Enlace al Documento de Cierre</a></p>
+      <p>&bull; <strong>Informe Ejecutivo Integral (Macroproyecto):</strong> <a href="https://docs.google.com/presentation/d/1N11gpkVH03zJqEb2lqRwQNP_KF1W0M0O-Hq5x6VZWSA/edit?usp=sharing" target="_blank" style="color: #0A4D2E; font-weight: 700;">Presentación Integral Consolidada (20 Diapositivas)</a></p>
+      <p>&bull; <strong>Repositorio Completo en GitHub:</strong> <a href="https://github.com/SubZKiller/comfenalco-innovacion-tecnologica" target="_blank" style="color: #0A4D2E; font-weight: 700;">https://github.com/SubZKiller/comfenalco-innovacion-tecnologica</a></p>
+      <p>&bull; <strong>Documento Borrador en Google Docs:</strong> <a href="https://docs.google.com/document/d/1Ky1aZ6Eg6p6WaXg73DCf_O0IwfN0baYF82Jge5TeEYw/edit?tab=t.0" target="_blank" style="color: #0A4D2E; font-weight: 700;">Enlace al Documento de Cierre</a></p>
     </div>
 
     <p>Al acercarnos a las festividades de Navidad y Año Nuevo, queremos extenderles nuestros mejores deseos de paz, bienestar y prosperidad. Que esta época sea una oportunidad para renovar esperanzas y fortalecer los propósitos que nos convocan. Desde Paz y Región, seguiremos promoviendo el compromiso con la construcción de paz, el desarrollo regional y una educación transformadora, convencidos de que las alianzas y el trabajo colaborativo son fundamentales para generar cambios significativos en nuestros territorios.</p>
